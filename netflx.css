@@ -1,0 +1,293 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    color: white;
+}
+body{
+    background-color: black;
+    margin-bottom: 200px;
+}
+.background-container{
+    position: relative;
+    overflow: hidden;
+    height: 185vh;
+    width: 100%;
+    padding: 20px 65px;
+}
+.background-container::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(images/pexels-irfanwindows-623147.jpg);
+    background-size: cover;
+    background-position: center;
+    
+    z-index: -2;
+}
+.background-container::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(245, 175, 175, 0.3),rgba(245, 175, 175, 0.005)) ;
+    z-index: -1;
+    filter: blur(250px);
+}
+.main{
+     background:  linear-gradient(to bottom, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.5)),url(images/movies.png); /* adds a dark cloak starting with 90% darkness at top to 50% at bottom */
+    width: 90vw;
+    margin: auto;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    border-radius: 30px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.main::after{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    content: "";
+    width: 100%;
+    height: 30%;
+    background: linear-gradient(to top, rgba(255, 255, 255, 0.2), transparent);
+    border-radius: 30px;
+    
+}
+.head{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+   
+}
+.netflix-logo{
+    width: 150px;
+    height: auto;
+    
+}
+.sign-in{
+    background-color: white;
+    border-radius: 40px;
+    width: 80px;
+    height: 35px;
+    cursor: pointer;
+    border: none;
+    color: black;
+}
+.main-content{
+    color: white;
+    text-align: center;
+}
+#intro1{
+    font-size: 60px;
+    font-weight: 800;
+    font-family: 'Open Sans', sans-serif;
+}
+#intro2{
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+#intro3{
+    font-size: 20px;
+    margin-bottom: 20px;
+    margin-top: 40px;
+}
+input{
+    border-radius: 40px;
+    height: 60px;
+    width: 350px;
+    font-size: 15px;
+    padding: 10px;
+    background-color: rgb(68,68,68,0.9);
+    border: none;
+}
+input::placeholder{
+    color: white;
+}
+#get-started{
+    height: 60px;
+    border-radius: 40px;
+    width: 200px;
+    background-color: #E50914;
+    color: white;
+    font-size: 20px;
+    border: none;
+
+}
+.tiles{
+    margin: 0 50px;
+}
+.title-slide-conatiner{
+    display: flex;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    align-items: center;
+}
+.title-slide{
+    display: flex;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    align-items: center;
+    position: relative;
+    padding: 0 20px;
+    scroll-behavior: smooth;
+}
+.scroll{
+    background-color: rgb(68,68,68,0.6);
+    border: none;
+    height: 80px;
+    padding: 5px;
+    width: 25px;
+    border-radius: 10px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+}
+.scroll.left{
+    left: 0;
+}
+.scroll.right{
+
+}
+.movie{
+    margin: 10px;
+    position: relative;
+    }
+.movie-cover{
+    height: 270px;
+    z-index: 1;
+    border-radius: 30px;
+    width: 150px;
+}
+.movie-num{
+    position: absolute;
+    z-index: 2;
+    font-size: 80px;
+    top: 20px;
+    left: -17px;
+    -webkit-text-stroke: 0.5px white;
+    color: rgba(0, 0, 0, 0.8);
+    font-family: "Patua One", serif;
+    font-weight: 800;
+    font-style: normal;
+}
+.tiles h2{
+    color: rgb(255,255,255,0.7);
+    font-family: 'Open Sans', sans-serif;
+    font-size: 30px;
+    
+}
+.reasons{
+    padding: 20px 95px;
+}
+.reason-div{
+    display: flex;
+}
+.reason-list{
+    width: 250px;
+    height: 140px;
+    background-color: rgb(68,68,68,0.6);
+    margin: 10px;
+    border-radius: 20px;
+    border: 2px solid rgb(68,68,68);
+   display: flex;
+   justify-content: space-between;
+   flex-direction: column;
+   padding: 20px;
+   font-family: 'Open Sans', sans-serif;
+   font-weight: 800;
+}
+.reason-img{
+    height: auto;
+    width: 40px;
+    align-self: flex-end;
+}
+.reasons h2{
+    color: rgb(255,255,255,0.7);
+    font-family: 'Open Sans', sans-serif;
+    font-size: 30px;
+    margin-left: 10px;
+}
+.faq{
+    padding: 20px 95px;
+}
+.faq h2{
+    color: rgb(255,255,255,0.7);
+    font-family: 'Open Sans', sans-serif;
+    font-size: 30px;
+}
+.question{
+    background-color: rgb(68,68,68,0.6);
+    width: 100%;
+    height: 70px;
+    margin: 10px 0;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 800;
+    padding: 0 20px;
+    cursor: pointer;
+}
+.question:hover{
+    background-color: rgba(94, 93, 93, 0.6);
+}
+.base{
+    padding: 20px 95px;
+    text-align: center;
+    
+}
+.base p:first-of-type{
+    margin: 15px;
+}
+.base-links{
+    padding: 20px 95px; 
+      
+}
+.links{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    
+}
+.links a{
+    margin: 10px 20px;
+    color: rgb(255,255,255,0.7);
+    font-family: 'Open Sans', sans-serif;
+    width: 250px;
+}
+select{
+    margin: 20px 100px; 
+    background-color: rgb(68,68,68,0.1);
+    width: 100px;
+    height: 35px;
+    border-radius: 20px;
+}
+.footer{
+    margin: 20px 100px;
+    color: rgb(255,255,255,0.7);
+}
+.faq-description{
+    display: none;
+}
+.description{
+    background-color: rgb(68,68,68,0.6);
+    width: 100%;
+    margin: 15px 0;
+    padding: 20px;
+    border-radius: 10px;
+    font-family: 'Open Sans', sans-serif;
+}
